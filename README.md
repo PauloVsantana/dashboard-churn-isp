@@ -1,5 +1,7 @@
 # Dashboard de churn para provedores
 
+![Capa do projeto](docs/capa.png)
+
 Indicadores de **churn, ativações e crescimento líquido** da base de um provedor de internet, com gráficos mensais, por cidade e por motivo de cancelamento. Também expõe uma **API JSON** para outros sistemas.
 
 > Roda em **modo demonstração** por padrão: base fictícia de 6.000 contratos em 3 anos, com sazonalidade e churn maior na zona rural.
